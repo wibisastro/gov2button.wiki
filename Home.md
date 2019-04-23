@@ -31,4 +31,4 @@
 
 ## Video
 
-[![Watch the video](https://img.youtube.com/vi/eBl90V46djQ/maxresdefault.jpg)](https://youtu.be/eBl90V46djQ)
+[![Watch the video](https://i.ytimg.com/vi/eBl90V46djQ/hqdefault.jpg)](https://youtu.be/eBl90V46djQ)
