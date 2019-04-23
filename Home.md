@@ -28,3 +28,7 @@
 
 * resetButton
 ** listen event dengan value resetButton, jika ada eksekusi method resetButton di atas
+
+## Video
+
+[![Watch the video](https://img.youtube.com/vi/eBl90V46djQ/maxresdefault.jpg)](https://youtu.be/eBl90V46djQ)
